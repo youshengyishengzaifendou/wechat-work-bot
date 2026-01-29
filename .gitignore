@@ -1,0 +1,29 @@
+# 依赖
+node_modules/
+package-lock.json
+
+# 环境变量（包含敏感信息，不要上传）
+.env
+
+# 日志文件
+logs/
+*.log
+npm-debug.log*
+
+# 测试文件
+test-*.js
+
+# 系统文件
+.DS_Store
+Thumbs.db
+nul
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 临时文件
+*.tmp
+*.bak
